@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "766421291333",
+    "project_id": "tlu-blog-f0557",
+    "storage_bucket": "tlu-blog-f0557.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766421291333:android:880a9d23e19a87af356e2c",
+        "android_client_info": {
+          "package_name": "com.example.demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCokDGEfnS9lTvLYxu6Xt-7aBqZye6aG_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
